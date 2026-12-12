@@ -1,7 +1,7 @@
 # C# from Zero
 
 Started: Monday 16 November 2026
-Last updated: 12 December 2026 · dates shifted +14 days after a 14-day pause (+24 days in total)
+Last updated: 12 December 2026 · Topics 3 and 4 finished · dates shifted +14 days after a 14-day pause (+24 days in total)
 
 ---
 
@@ -10,9 +10,9 @@ Last updated: 12 December 2026 · dates shifted +14 days after a 14-day pause (+
 | | |
 |---|---|
 | **Stage** | 1 of 3 — The language |
-| **Topic** | 3 of 9 — Types |
-| **Status** | Topics 1 and 2 complete |
-| **Next step** | Topic 3, Step 1 — what happens when a whole number isn't enough |
+| **Topic** | 5 of 9 — `if` |
+| **Status** | Topics 1 to 4 complete |
+| **Next step** | Topic 5, Step 1 — making code choose between two paths |
 | **On schedule?** | No. Dates moved +24 days in total after two pauses. Pace is below the 8–12 hrs/week the plan assumes. |
 
 ---
@@ -53,9 +53,9 @@ Stage 2, when moving one is only one new idea.
 |---|---|---|---|
 | 1 | Statements and output | One instruction. How to see its result. | **Done — 17 Nov** |
 | 2 | Variables | Boxes with names that hold values | **Done — 27 Nov** |
-| 3 | Types | Numbers, text, true/false. Why C# needs to know. | **← I am here** |
-| 4 | Arithmetic | Doing maths with values | Not started |
-| 5 | `if` | Making code choose between two paths | Not started |
+| 3 | Types | Numbers, text, true/false. Why C# needs to know. | **Done — 12 Dec** |
+| 4 | Arithmetic | Doing maths with values | **Done — 12 Dec** |
+| 5 | `if` | Making code choose between two paths | **← I am here** |
 | 6 | Methods | Naming a piece of work. Giving it input. Getting output. | Not started |
 | 7 | Loops | Doing something many times | Not started |
 | 8 | Lists | Holding many values at once | Not started |

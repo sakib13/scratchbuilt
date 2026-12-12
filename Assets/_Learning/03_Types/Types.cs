@@ -7,6 +7,11 @@ public class Types : MonoBehaviour
     {
         int half = (int)(10f/4);
         Debug.Log(half);
+        string myName = "sakib";
+        Debug.Log(myName);
+        bool isLearning = true;
+        Debug.Log(isLearning);
+
     }
 
     // Update is called once per frame

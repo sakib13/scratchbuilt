@@ -24,9 +24,9 @@ Full topic list, dates and current position: **[PLAN.md](PLAN.md)**
 |---|---|---|
 | 01 | Statements and output | Done |
 | 02 | Variables | Done |
-| 03 | Types | In progress |
-| 04 | Arithmetic | — |
-| 05 | `if` | — |
+| 03 | Types | Done |
+| 04 | Arithmetic | Done |
+| 05 | `if` | In progress |
 | 06 | Methods | — |
 | 07 | Loops | — |
 | 08 | Lists | — |

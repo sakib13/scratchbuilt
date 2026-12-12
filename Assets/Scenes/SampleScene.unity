@@ -399,6 +399,7 @@ GameObject:
   - component: {fileID: 801564482}
   - component: {fileID: 801564483}
   - component: {fileID: 801564484}
+  - component: {fileID: 801564485}
   m_Layer: 0
   m_Name: Cube
   m_TagString: Untagged
@@ -542,11 +543,23 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 801564476}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1ac420b3a52f28243a0ef5e39d3b654b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Types
+--- !u!114 &801564485
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 801564476}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33a036e63d63d7e40997db0e42900a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Arithmetic
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
