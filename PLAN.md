@@ -127,11 +127,16 @@ and proved on 16 November 2026.
 
 # WHAT GOES WHERE
 
-## There is exactly one document: this file
+## There are exactly two documents
 
-`PLAN.md` is the only document in this project. Claude will not create a second one. No session
-notes, no reference sheets, no summaries, no cheat sheets. If Claude wants to write a new
-document, Claude must ask first and give a reason.
+| File | Who it is for | What it holds |
+|---|---|---|
+| `PLAN.md` | **Me** | Everything. Where I am, where I am going, dates, how we work. |
+| `README.md` | **Visitors to GitHub** | Short and fixed in size. What the project is, the 23-topic status table, how the folders are organised. Factual only — nothing personal, no story. It points here for detail. |
+
+No third document. No session notes, no reference sheets, no summaries, no cheat sheets. If Claude
+wants to write a new document, Claude must ask first and give a reason. `README.md` was added on
+12 December 2026 after I asked for it.
 
 Everything else in the project is either my code or Unity's own files.
 
@@ -140,11 +145,31 @@ Everything else in the project is either my code or Unity's own files.
 | Path | What it is | How many by April 2027 |
 |---|---|---|
 | `PLAN.md` | This file | 1 |
+| `README.md` | The GitHub front door | 1 |
+| `.gitignore` | Tells git to skip Unity's generated files | 1 |
 | `Assets/_Learning/01_Statements/` … `23_Refactoring/` | My code, one folder per topic | 23 folders |
 | `Assets/Scenes/`, `Assets/Settings/` | Unity's files. Not mine. Do not touch. | unchanged |
 
-So after three months I have one document and 23 numbered folders of my own code. Folder 7 is
+So after three months I have two documents and 23 numbered folders of my own code. Folder 7 is
 loops. Folder 18 is interfaces. That is an index, not a pile.
+
+## GitHub
+
+Repository: **https://github.com/sakib13/scratchbuilt** · public · created 12 December 2026.
+
+My name is the only name on it. Nothing else is ever credited as an author or contributor.
+
+**When I say "close out for today", Claude does all of this, in order, then confirms:**
+
+| # | Action |
+|---|---|
+| 1 | Update `PLAN.md` — topic status, `Next step`, `Last updated` |
+| 2 | Update the `README.md` status table if a topic finished |
+| 3 | Commit the work with a plain message naming the topic |
+| 4 | Push to GitHub |
+| 5 | Report back what was pushed — only then is it safe to close the window |
+
+Nothing is pushed in the middle of a session unless I ask.
 
 ## When Claude updates this file
 
